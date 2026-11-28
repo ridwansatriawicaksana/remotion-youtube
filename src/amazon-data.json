@@ -1,0 +1,469 @@
+{
+ "durationSec": 159.62,
+ "fps": 30,
+ "totalFrames": 4789,
+ "shots": [
+  {
+   "start": 0.44,
+   "end": 3.3,
+   "image": "01"
+  },
+  {
+   "start": 3.3,
+   "end": 7.92,
+   "image": "02"
+  },
+  {
+   "start": 8.4,
+   "end": 11.46,
+   "image": "03"
+  },
+  {
+   "start": 11.94,
+   "end": 13.92,
+   "image": "04"
+  },
+  {
+   "start": 14.42,
+   "end": 17.94,
+   "image": "05"
+  },
+  {
+   "start": 18.46,
+   "end": 22.98,
+   "image": "06"
+  },
+  {
+   "start": 23.66,
+   "end": 29.02,
+   "image": "07"
+  },
+  {
+   "start": 29.02,
+   "end": 31.46,
+   "image": "08"
+  },
+  {
+   "start": 32.08,
+   "end": 36.72,
+   "image": "09"
+  },
+  {
+   "start": 37.34,
+   "end": 41.9,
+   "image": "10"
+  },
+  {
+   "start": 42.36,
+   "end": 45.18,
+   "image": "11"
+  },
+  {
+   "start": 45.46,
+   "end": 50.1,
+   "image": "12"
+  },
+  {
+   "start": 50.92,
+   "end": 55.34,
+   "image": "13"
+  },
+  {
+   "start": 55.34,
+   "end": 61.68,
+   "image": "14"
+  },
+  {
+   "start": 62.34,
+   "end": 65.3,
+   "image": "15"
+  },
+  {
+   "start": 65.5,
+   "end": 68.46,
+   "image": "16"
+  },
+  {
+   "start": 69.2,
+   "end": 74.34,
+   "image": "17"
+  },
+  {
+   "start": 74.34,
+   "end": 77.76,
+   "image": "18"
+  },
+  {
+   "start": 77.76,
+   "end": 82.48,
+   "image": "19"
+  },
+  {
+   "start": 82.48,
+   "end": 89.18,
+   "image": "20"
+  },
+  {
+   "start": 89.82,
+   "end": 95.06,
+   "image": "21"
+  },
+  {
+   "start": 95.06,
+   "end": 99.02,
+   "image": "22"
+  },
+  {
+   "start": 99.54,
+   "end": 102.74,
+   "image": "23"
+  },
+  {
+   "start": 102.74,
+   "end": 107.16,
+   "image": "24"
+  },
+  {
+   "start": 107.9,
+   "end": 113.22,
+   "image": "25"
+  },
+  {
+   "start": 113.78,
+   "end": 120.74,
+   "image": "26"
+  },
+  {
+   "start": 121.06,
+   "end": 125.72,
+   "image": "27"
+  },
+  {
+   "start": 126.34,
+   "end": 129.78,
+   "image": "28"
+  },
+  {
+   "start": 129.78,
+   "end": 133.72,
+   "image": "29"
+  },
+  {
+   "start": 134.54,
+   "end": 137.36,
+   "image": "30"
+  },
+  {
+   "start": 137.36,
+   "end": 142.98,
+   "image": "31"
+  },
+  {
+   "start": 143.68,
+   "end": 148.88,
+   "image": "32"
+  },
+  {
+   "start": 148.88,
+   "end": 155.34,
+   "image": "33"
+  },
+  {
+   "start": 156.12,
+   "end": 159.14,
+   "image": "34"
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.44,
+   "end": 3.3,
+   "text": "Satellit bisa memotret Amazon dari luar angkasa, tapi"
+  },
+  {
+   "start": 3.3,
+   "end": 6.62,
+   "text": "di bawah lautan hijau itu masih banyak hal"
+  },
+  {
+   "start": 6.62,
+   "end": 7.92,
+   "text": "yang belum diketahui ilmuwan."
+  },
+  {
+   "start": 8.4,
+   "end": 9.24,
+   "text": "Kenapa bisa begitu?"
+  },
+  {
+   "start": 10.04,
+   "end": 11.46,
+   "text": "Pertama, luruskan dulu."
+  },
+  {
+   "start": 11.94,
+   "end": 13.92,
+   "text": "Amazon bukan tanah tak berpenghuni."
+  },
+  {
+   "start": 14.42,
+   "end": 16.86,
+   "text": "Masyarakat adat sudah hidup di sana lebih dari"
+  },
+  {
+   "start": 16.86,
+   "end": 17.94,
+   "text": "12.000 tahun."
+  },
+  {
+   "start": 18.46,
+   "end": 21.86,
+   "text": "Jadi yang lebih tepat, banyak bagiannya masih minim"
+  },
+  {
+   "start": 21.86,
+   "end": 22.98,
+   "text": "penelitian ilmiah."
+  },
+  {
+   "start": 23.66,
+   "end": 24.96,
+   "text": "Kedua, ukurannya."
+  },
+  {
+   "start": 25.6,
+   "end": 28.16,
+   "text": "Hutan hujan Amazon luasnya sekitar 5,5 juta"
+  },
+  {
+   "start": 28.16,
+   "end": 29.02,
+   "text": "kilometer persegi."
+  },
+  {
+   "start": 29.02,
+   "end": 31.46,
+   "text": "Hampir 3 kali daratan Indonesia."
+  },
+  {
+   "start": 32.08,
+   "end": 35.66,
+   "text": "Pohonnya diperkirakan ratusan miliar dengan lebih dari 15.000"
+  },
+  {
+   "start": 35.66,
+   "end": 36.72,
+   "text": "jenis."
+  },
+  {
+   "start": 37.34,
+   "end": 38.7,
+   "text": "Ketiga, akses."
+  },
+  {
+   "start": 39.26,
+   "end": 41.9,
+   "text": "Sejak dulu, sungai menjadi jalan masuk utama."
+  },
+  {
+   "start": 42.36,
+   "end": 45.18,
+   "text": "Kadang satu-satunya, di hutan yang lebih tinggi,"
+  },
+  {
+   "start": 45.46,
+   "end": 48.44,
+   "text": "perjalanan darat lebih mudah saat kemarau panjang karena"
+  },
+  {
+   "start": 48.44,
+   "end": 50.1,
+   "text": "lumpur dan genangannya berkurang."
+  },
+  {
+   "start": 50.92,
+   "end": 54.44,
+   "text": "Sebuah studi memetakan hampir 7.700 lokasi penelitian"
+  },
+  {
+   "start": 54.44,
+   "end": 55.34,
+   "text": "di Amazon Brasil."
+  },
+  {
+   "start": 55.34,
+   "end": 59.16,
+   "text": "Hasilnya, riset lebih mungkin dilakukan di tempat yang"
+  },
+  {
+   "start": 59.16,
+   "end": 61.68,
+   "text": "mudah dijangkau dan dekat fasilitas penelitian."
+  },
+  {
+   "start": 62.34,
+   "end": 65.3,
+   "text": "Sekitar 54 persen habitat hutan yang tidak terjangkau,"
+  },
+  {
+   "start": 65.5,
+   "end": 68.46000000000001,
+   "text": "masuk kategori dengan peluang diteliti paling rendah."
+  },
+  {
+   "start": 69.2,
+   "end": 70.78,
+   "text": "Keempat, sumber daya."
+  },
+  {
+   "start": 71.36,
+   "end": 74.34,
+   "text": "Pada tahun 2022, untuk bidang keanekaragaman hayati"
+  },
+  {
+   "start": 74.34,
+   "end": 77.76,
+   "text": "di Brasil, Amazon hanya mendapat 13 persen beasiswa"
+  },
+  {
+   "start": 77.76,
+   "end": 81.46000000000001,
+   "text": "S2, S3, dan pasca doktoral, serta menampung 11"
+  },
+  {
+   "start": 81.46000000000001,
+   "end": 82.48,
+   "text": "persen penelitinya."
+  },
+  {
+   "start": 82.48,
+   "end": 86.56,
+   "text": "Dana per peneliti setara atau lebih baik, tapi pembagian"
+  },
+  {
+   "start": 86.56,
+   "end": 89.18,
+   "text": "dana per luas wilayah sangat timpang."
+  },
+  {
+   "start": 89.82,
+   "end": 91.44,
+   "text": "Kelima, wilayah adat."
+  },
+  {
+   "start": 92.03999999999999,
+   "end": 95.06,
+   "text": "Di Amazon Brasil, wilayah adat mencakup sekitar 23"
+  },
+  {
+   "start": 95.06,
+   "end": 98.42,
+   "text": "persen area, dan peluang penelitian di sana sedikit"
+  },
+  {
+   "start": 98.42,
+   "end": 99.02000000000001,
+   "text": "lebih rendah."
+  },
+  {
+   "start": 99.53999999999999,
+   "end": 102.74000000000001,
+   "text": "Menurut salah satu penelitinya, penyebabnya bisa jadi akses"
+  },
+  {
+   "start": 102.74000000000001,
+   "end": 105.28,
+   "text": "yang lebih sulit atau belum adanya mekanisme yang"
+  },
+  {
+   "start": 105.28,
+   "end": 107.16,
+   "text": "menghubungkan ilmuwan dengan komunitas."
+  },
+  {
+   "start": 107.9,
+   "end": 109.74000000000001,
+   "text": "Keenam, hutan yang rapat."
+  },
+  {
+   "start": 109.74000000000001,
+   "end": 113.22,
+   "text": "Di bawah tajuknya, jejak masa lalu bisa tersembunyi."
+  },
+  {
+   "start": 113.78,
+   "end": 117.28,
+   "text": "Dengan lidar teknologi laser dari udara, ilmuwan menemukan"
+  },
+  {
+   "start": 117.28,
+   "end": 120.74,
+   "text": "24 struktur tanah kuno yang sebelumnya tidak tercatat."
+  },
+  {
+   "start": 121.06,
+   "end": 124.7,
+   "text": "Padahal, data yang diperiksa hanya mencakup 0,08"
+  },
+  {
+   "start": 124.7,
+   "end": 125.72,
+   "text": "persen Amazon."
+  },
+  {
+   "start": 126.34,
+   "end": 129.78,
+   "text": "Model mereka, memperkirakan masih ada sekitar 10 ribu"
+  },
+  {
+   "start": 129.78,
+   "end": 133.28,
+   "text": "hingga hampir 24 ribu struktur serupa yang belum"
+  },
+  {
+   "start": 133.28,
+   "end": 133.72,
+   "text": "ditemukan."
+  },
+  {
+   "start": 134.54,
+   "end": 137.36,
+   "text": "Jadi, penyebabnya bukan cuma hutan yang luas."
+  },
+  {
+   "start": 137.36,
+   "end": 141.9,
+   "text": "Ada soal akses, jarak, sumber daya, dan hubungan"
+  },
+  {
+   "start": 141.9,
+   "end": 142.98,
+   "text": "dengan masyarakat di sana."
+  },
+  {
+   "start": 143.68,
+   "end": 144.7,
+   "text": "Waktunya pun terbatas."
+  },
+  {
+   "start": 145.3,
+   "end": 148.88,
+   "text": "Di Amazon Brasil, 15 sampai 18 persen area"
+  },
+  {
+   "start": 148.88,
+   "end": 152.32,
+   "text": "yang paling terabaikan oleh riset sangat rentan terhadap"
+  },
+  {
+   "start": 152.32,
+   "end": 155.34,
+   "text": "perubahan iklim dan penggunaan lahan pada tahun 2050."
+  },
+  {
+   "start": 156.12,
+   "end": 159.14,
+   "text": "Kita bisa kehilangan sesuatu sebelum sempat mengenalnya."
+  }
+ ]
+}

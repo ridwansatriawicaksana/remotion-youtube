@@ -1,0 +1,89 @@
+name: Render video
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install ffmpeg and Chrome dependencies
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 libpango-1.0-0 libcairo2
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Ensure headless Chrome
+        run: npx remotion browser ensure
+
+      - name: Read render target
+        id: target
+        run: |
+          echo "composition=$(node -p "require('./render-target.json').composition")" >> "$GITHUB_OUTPUT"
+          echo "voiceover=$(node -p "require('./render-target.json').voiceover")" >> "$GITHUB_OUTPUT"
+          echo "output=$(node -p "require('./render-target.json').output")" >> "$GITHUB_OUTPUT"
+
+      - name: Decode assets
+        run: |
+          set -e
+          find public -name '*.jpg.b64' -exec sh -c 'base64 -d "$1" > "${1%.b64}"' _ {} \;
+          VO="${{ steps.target.outputs.voiceover }}"
+          cat "${VO}.b64.part"* | base64 -d > "$VO"
+          ls -la "$VO"
+
+      - name: Render silent video
+        run: |
+          set -o pipefail
+          npx remotion render src/index.ts "${{ steps.target.outputs.composition }}" "out/${{ steps.target.outputs.output }}-silent.mp4" --concurrency=1 2>&1 | tee render.log
+
+      - name: Mix voiceover audio
+        run: |
+          ffmpeg -y -i "out/${{ steps.target.outputs.output }}-silent.mp4" -i "${{ steps.target.outputs.voiceover }}" -c:v copy -c:a aac -b:a 192k -shortest "out/${{ steps.target.outputs.output }}.mp4"
+          ffprobe -v error -show_entries stream=codec_name,codec_type,width,height,r_frame_rate,sample_rate,channels -show_entries format=duration,size -of default=noprint_wrappers=1 "out/${{ steps.target.outputs.output }}.mp4"
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.target.outputs.output }}
+          path: out/${{ steps.target.outputs.output }}.mp4
+          if-no-files-found: error
+
+      - name: Publish release with MP4
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "render-${{ github.run_number }}" "out/${{ steps.target.outputs.output }}.mp4" \
+            --title "${{ steps.target.outputs.composition }} render #${{ github.run_number }}" \
+            --notes "${{ steps.target.outputs.composition }} rendered by GitHub Actions, run ${{ github.run_number }}."
+
+      - name: Report result as issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          STATUS="${{ job.status }}"
+          {
+            echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "Status: $STATUS"
+            echo "Composition: ${{ steps.target.outputs.composition }}"
+            echo ""
+            echo "## Render log (last 60 lines)"
+            echo '```'
+            tail -n 60 render.log 2>/dev/null || echo "(no render log)"
+            echo '```'
+          } > /tmp/issue-body.md
+          gh issue create --title "Render #${{ github.run_number }}: $STATUS" --body-file /tmp/issue-body.md
